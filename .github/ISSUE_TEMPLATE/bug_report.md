@@ -8,22 +8,22 @@ assignees: ''
 ---
 
 ## Describe the bug
-- 
+-
 
 ## To Reproduce
-- 
+-
 
 ## Expected behavior
-- 
+-
 
 ## Screenshots
-- 
+-
 
 ## Additional Solution
-- 
+-
 
 ## Possible Solution
-- 
+-
 
 ## Your Enviroment
-- 
+-
